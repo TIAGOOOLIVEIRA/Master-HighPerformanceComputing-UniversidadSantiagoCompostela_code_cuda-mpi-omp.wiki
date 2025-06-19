@@ -1,1 +1,2 @@
-Welcome to the Master-HighPerformanceComputing-UniversidadSantiagoCompostela_code_cuda-mpi-omp wiki!
+Welcome to my Master Thesis for High Performance Computing wiki!
+
